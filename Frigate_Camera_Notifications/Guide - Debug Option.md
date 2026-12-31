@@ -67,7 +67,7 @@ params:
           button 1 Text/URL/Icon: View Clip (REDACTED/api/frigate/notifications/1726383908.860047-zjn8r0/car_port/clip.mp4) , 
           button 2 Text/URL/Icon: View Stream (REDACTED/api/camera_proxy_stream/camera.car_port?token=11d76014953a85dcfc1a9d0dea25f3aa3d8234ded506397bfba013019729aef2) , 
           button 3 Text/URL/Icon: Silence New Notifications (REDACTED) , 
-          icon: mdi:homeassistant
+          icon: mdi:home-assistant
           tv: False, 
           tv_position: center, 
           tv_size: large, 
